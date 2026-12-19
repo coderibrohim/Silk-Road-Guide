@@ -1,6 +1,69 @@
 {
+  "Meta": {
+    "siteTitle": "Silk Road Guide",
+    "siteDescription": "O'zbekiston bo'ylab sayohat: shaharlar, ko'rgazmali joylar, xarita va tayyor yo'nalishlar uch tilda."
+  },
+  "Nav": {
+    "cities": "Shaharlar",
+    "routes": "Yo'nalishlar",
+    "favorites": "Saralanganlar",
+    "menu": "Menyu",
+    "language": "Til"
+  },
   "Home": {
-    "title": "Buyuk Ipak yo'li izidan yuring",
-    "subtitle": "Samarqand, Buxoro, Xiva va Toshkent: ko'rgazmali joylar, xarita va tayyor yo'nalishlar."
+    "heroTitle": "Buyuk Ipak yo'li izidan yuring",
+    "heroText": "Samarqand, Buxoro, Xiva va Toshkent: ko'rgazmali joylar, xarita va tayyor yo'nalishlar uch tilda.",
+    "ctaRoutes": "Yo'nalish tanlash",
+    "ctaCities": "Shaharlarni ko'rish",
+    "mapCaption": "Asosiy yo'nalish: Toshkent, Samarqand, Buxoro, Xiva",
+    "citiesTitle": "Shaharlar",
+    "citiesText": "To'rtta shahar, to'rt xil kayfiyat. Qaysidan boshlashni o'zingiz tanlang.",
+    "allCities": "Barcha shaharlar",
+    "routesTitle": "Tayyor yo'nalishlar",
+    "routesText": "Kunma-kun reja: qayerga borish va nimani ko'rish.",
+    "allRoutes": "Barcha yo'nalishlar",
+    "days": "{count} kun",
+    "whyTitle": "Sayohatni osonlashtiramiz",
+    "why1Title": "Uch tilda",
+    "why1Text": "Butun sayt o'zbek, rus va ingliz tillarida. Tilni bir bosishda almashtirasiz.",
+    "why2Title": "Xaritada",
+    "why2Text": "Har bir shahar xaritada ko'rinadi, qayerdaligini darrov tushunasiz.",
+    "why3Title": "O'z ro'yxatingiz",
+    "why3Text": "Yoqqan shaharlarni saqlab qo'ying, ular shu qurilmada qoladi.",
+    "ctaTitle": "Safaringizni bugun boshlang",
+    "ctaText": "Tayyor yo'nalishni oching yoki shaharlardan boshlang.",
+    "ctaButton": "Yo'nalishlarni ochish"
+  },
+  "Cities": {
+    "title": "Shaharlar",
+    "subtitle": "O'zbekistonning tarixiy va zamonaviy shaharlari",
+    "highlights": "Ko'rgazmali joylar",
+    "back": "Barcha shaharlar",
+    "more": "Batafsil",
+    "mapTitle": "Xaritada",
+    "mapHint": "Belgini bosing va shahar sahifasiga o'ting.",
+    "openCity": "Sahifani ochish",
+    "otherCities": "Boshqa shaharlar",
+    "inRoutes": "Bu shahar kiradigan yo'nalishlar",
+    "viewRoutes": "Yo'nalishlarni ko'rish"
+  },
+  "Routes": {
+    "title": "Yo'nalishlar",
+    "subtitle": "Kunma-kun tayyor rejalar. Vaqtingizga mos keladiganini tanlang.",
+    "day": "{n}-kun",
+    "citiesInRoute": "Shaharlar"
+  },
+  "Favorites": {
+    "title": "Saralanganlar",
+    "subtitle": "Saqlangan shaharlar shu qurilmadagi brauzerda turadi.",
+    "emptyTitle": "Hali hech narsa saqlanmagan",
+    "emptyText": "Shahar kartochkasidagi yurak belgisini bosing, shahar shu yerga tushadi.",
+    "emptyCta": "Shaharlarni ko'rish",
+    "add": "Saralanganlarga qo'shish",
+    "remove": "Saralanganlardan olib tashlash"
+  },
+  "Footer": {
+    "tagline": "O'zbekiston bo'ylab sayohat qo'llanmasi",
+    "rights": "© 2026 Silk Road Guide"
   }
 }

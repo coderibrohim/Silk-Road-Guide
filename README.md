@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Silk Road Guide
 
-## Getting Started
+O'zbekiston bo'ylab sayohat qo'llanmasi. Uch tilda (uz / ru / en) ishlaydi.
 
-First, run the development server:
+**Texnologiyalar:** Next.js (App Router), TypeScript, Tailwind CSS 4, next-intl, Leaflet (OpenStreetMap).
+
+## Ishga tushirish
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`http://localhost:3000` o'zi `/uz` ga o'tadi.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Sahifalar
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Manzil | Tavsif |
+|---|---|
+| `/[til]` | Bosh sahifa |
+| `/[til]/cities` | Shaharlar va xarita |
+| `/[til]/cities/[slug]` | Shahar sahifasi (xarita, yo'nalishlar) |
+| `/[til]/routes` | Kunma-kun tayyor yo'nalishlar |
+| `/[til]/favorites` | Saralanganlar (brauzerda, `localStorage`) |
 
-## Learn More
+## Qayerda nima
 
-To learn more about Next.js, take a look at the following resources:
+- `src/data/cities.ts`: shaharlar. Rasm qo'shish uchun `image: "/cities/samarkand.jpg"` yozing va faylni `public/cities/` ga tashlang. Rasm bo'lmasa, naqshli tasvir chiqadi.
+- `src/data/routes.ts`: yo'nalishlar va kunlik rejalar.
+- `src/messages/*.json`: tarjimalar.
+- `src/app/globals.css`: ranglar va shriftlar (`@theme`).
+- `src/components/`: Navbar, Footer, CityCard, CityArt, xarita, saralanganlar.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Keyingi qadam
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Login (Auth.js) oxirida qo'shiladi; shunda saralanganlar `localStorage` dan bazaga o'tkaziladi.

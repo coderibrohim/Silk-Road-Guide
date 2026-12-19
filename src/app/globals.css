@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-ink: #0e1a3d;
+  --color-lapis: #1f3c88;
+  --color-turq: #0b7a78;
+  --color-turq-bright: #1ab5b0;
+  --color-saffron: #f4a62a;
+  --color-rose: #c8385e;
+  --color-paper: #f5f6f2;
+  --color-mist: #e6ebe4;
+  --color-line: #d5dad0;
+  --color-muted: #4a5470;
+  --font-display: "Unbounded Variable", system-ui, sans-serif;
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-saffron);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Sharq naqshi (sakkiz uchli yulduz) */
+.tile-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64' fill='none' stroke='white' stroke-width='1.2'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Crect x='14' y='14' width='36' height='36' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+/* Hero xaritasi: yo'l chiziladi */
+.route-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: route-draw 2.6s ease-out 0.3s forwards;
+}
+.route-node {
+  opacity: 0;
+  animation: route-pop 0.45s ease-out forwards;
+}
+.route-label { font-size: 24px; }
+@media (min-width: 1024px) {
+  .route-label { font-size: 18px; }
+}
+@keyframes route-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes route-pop {
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .route-path { animation: none; stroke-dashoffset: 0; }
+  .route-node { animation: none; opacity: 1; }
+}
+
+/* Leaflet */
+.leaflet-container {
+  z-index: 0;
+  font-family: var(--font-sans);
+}
+.map-pin {
+  display: block;
+  width: 28px;
+  height: 28px;
+  box-sizing: border-box;
+  border-radius: 50% 50% 50% 0;
+  background: var(--color-saffron);
+  border: 3px solid var(--color-ink);
+  transform: rotate(-45deg);
 }

@@ -1,6 +1,69 @@
 {
+  "Meta": {
+    "siteTitle": "Silk Road Guide",
+    "siteDescription": "Travel Uzbekistan: cities, sights, a map and ready-made routes in three languages."
+  },
+  "Nav": {
+    "cities": "Cities",
+    "routes": "Routes",
+    "favorites": "Saved",
+    "menu": "Menu",
+    "language": "Language"
+  },
   "Home": {
-    "title": "Follow the Great Silk Road",
-    "subtitle": "Samarkand, Bukhara, Khiva and Tashkent: sights, a map and ready-made routes."
+    "heroTitle": "Follow the Great Silk Road",
+    "heroText": "Samarkand, Bukhara, Khiva and Tashkent: sights, a map and ready-made routes in three languages.",
+    "ctaRoutes": "Pick a route",
+    "ctaCities": "Explore cities",
+    "mapCaption": "Main route: Tashkent, Samarkand, Bukhara, Khiva",
+    "citiesTitle": "Cities",
+    "citiesText": "Four cities, four different moods. Choose where to start.",
+    "allCities": "All cities",
+    "routesTitle": "Ready-made routes",
+    "routesText": "A day-by-day plan: where to go and what to see.",
+    "allRoutes": "All routes",
+    "days": "{count, plural, one {# day} other {# days}}",
+    "whyTitle": "We make the trip easier",
+    "why1Title": "In three languages",
+    "why1Text": "The whole site is in Uzbek, Russian and English. Switch language in one tap.",
+    "why2Title": "On the map",
+    "why2Text": "Every city is marked on the map, so you see right away where it is.",
+    "why3Title": "Your own list",
+    "why3Text": "Save the cities you like. They stay on this device.",
+    "ctaTitle": "Start your trip today",
+    "ctaText": "Open a ready-made route or begin with the cities.",
+    "ctaButton": "Open routes"
+  },
+  "Cities": {
+    "title": "Cities",
+    "subtitle": "Historic and modern cities of Uzbekistan",
+    "highlights": "Top sights",
+    "back": "All cities",
+    "more": "Learn more",
+    "mapTitle": "On the map",
+    "mapHint": "Tap a marker to open the city page.",
+    "openCity": "Open page",
+    "otherCities": "Other cities",
+    "inRoutes": "Routes that include this city",
+    "viewRoutes": "View routes"
+  },
+  "Routes": {
+    "title": "Routes",
+    "subtitle": "Ready-made day-by-day plans. Pick the one that fits your time.",
+    "day": "Day {n}",
+    "citiesInRoute": "Cities"
+  },
+  "Favorites": {
+    "title": "Saved",
+    "subtitle": "Saved cities are kept in the browser on this device.",
+    "emptyTitle": "Nothing saved yet",
+    "emptyText": "Tap the heart on a city card and it will appear here.",
+    "emptyCta": "Explore cities",
+    "add": "Save city",
+    "remove": "Remove from saved"
+  },
+  "Footer": {
+    "tagline": "A travel guide to Uzbekistan",
+    "rights": "© 2026 Silk Road Guide"
   }
 }
